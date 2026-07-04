@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chai Corner — Karachi's Favourite Chai Spot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER : FLEXBOX (logo left, nav right, space-between) ===== -->
+  <header class="site-header">
+    <div class="logo">Chai <span>Corner</span></div>
+    <nav class="nav-links">
+      <a href="#about">Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#footer" class="nav-cta">Visit Us</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO : POSITION RELATIVE + ABSOLUTE badge ===== -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Karachi • Since 1998</p>
+      <h1>Chai that remembers<br>your evening.</h1>
+      <p class="hero-sub">Slow-brewed doodh patti, warm karak chai, and a corner table that's always kept for you.</p>
+      <a href="#menu" class="btn-primary">See the Menu</a>
+    </div>
+    <div class="hero-badge">28 yrs<br><span>of chai</span></div>
+  </section>
+
+  <!-- ===== ABOUT : BOX MODEL demo (border, padding, margin) ===== -->
+  <section class="about" id="about">
+    <div class="about-card">
+      <h2>Our Story</h2>
+      <p>What started as a single kettle on a Tariq Road footpath is now the corner everyone in the neighbourhood knows. Same recipe, same fire, same handwritten menu on the wall — only the crowd has grown.</p>
+    </div>
+    <div class="about-stats">
+      <div class="stat-box">
+        <strong>28</strong>
+        <span>Years brewing</span>
+      </div>
+      <div class="stat-box">
+        <strong>12</strong>
+        <span>Chai varieties</span>
+      </div>
+      <div class="stat-box">
+        <strong>4</strong>
+        <span>Family generations</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU : FLEXBOX cards that wrap ===== -->
+  <section class="menu" id="menu">
+    <h2>What's Brewing</h2>
+    <div class="menu-list">
+      <div class="menu-item">
+        <h3>Karak Chai</h3>
+        <p>Strong, milky, and unapologetically sweet.</p>
+        <span class="price">Rs. 60</span>
+      </div>
+      <div class="menu-item">
+        <h3>Doodh Patti</h3>
+        <p>Slow-simmered leaves, full-cream milk.</p>
+        <span class="price">Rs. 70</span>
+      </div>
+      <div class="menu-item">
+        <h3>Adrak Chai</h3>
+        <p>Fresh ginger, cracked black pepper.</p>
+        <span class="price">Rs. 75</span>
+      </div>
+      <div class="menu-item">
+        <h3>Kashmiri Chai</h3>
+        <p>Rose-pink, pistachio dusted.</p>
+        <span class="price">Rs. 120</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY : RESPONSIVE CSS GRID ===== -->
+  <section class="gallery" id="gallery">
+    <h2>From the Corner</h2>
+    <div class="grid-wrap">
+      <div class="grid-item tall">Kettle on the fire</div>
+      <div class="grid-item">Evening crowd</div>
+      <div class="grid-item">Handwritten menu</div>
+      <div class="grid-item wide">Old wooden benches</div>
+      <div class="grid-item">First cup of the day</div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER : FLEXBOX ===== -->
+  <footer class="site-footer" id="footer">
+    <div class="footer-block">
+      <h3>Chai Corner</h3>
+      <p>Tariq Road, Karachi</p>
+    </div>
+    <div class="footer-block">
+      <h4>Timings</h4>
+      <p>Daily · 4pm – 1am</p>
+    </div>
+    <div class="footer-block">
+      <h4>Find Us</h4>
+      <p>chai@corner.pk</p>
+    </div>
+  </footer>
+
+</body>
+</html>
